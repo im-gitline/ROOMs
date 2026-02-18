@@ -1,0 +1,14 @@
+.DS_Store
+.claude/
+
+# Runtime data and uploads
+data/
+uploads/
+cache/
+status/
+chats/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
